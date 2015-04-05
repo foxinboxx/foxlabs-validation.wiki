@@ -16,7 +16,7 @@
 * ... [[4.1. Constraint annotations|4.-Annotations#41-constraint-annotations]]
 * ... [[4.2. Converter annotations|4.-Annotations#42-converter-annotations]]
 * ... [[4.3. Custom annotations|4.-Annotations#43-custom-annotations]]
-* [[4. Customization]]
+* [[5. Customization]]
 * ... [[5.1. Implementing your own constraint|5.-Customization#51-implementing-your-own-constraint]]
 * ... [[5.2. Implementing your own converter|5.-Customization#52-implementing-your-own-converter]]
 * ... [[5.3. Customizing other components|5.-Customization#53-customizing-other-components]]
