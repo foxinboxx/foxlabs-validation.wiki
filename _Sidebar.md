@@ -12,3 +12,7 @@
 * ... [[3.4. Entity metadata|3.-Architecture#34-entity-metadata]]
 * ... [[3.5. Validator and its factory|3.-Architecture#35-validator-and-its-factory]]
 * ... [[3.6. Validating groups|3.-Architecture#36-validating-groups]]
+* [[4. Annotations]]
+* ... [[4.1. Constraint annotations|4.-Annotations#41-constraint-annotations]]
+* ... [[4.2. Converter annotations|4.-Annotations#42-converter-annotations]]
+* ... [[4.3. Custom annotations|4.-Annotations#43-custom-annotations]]
