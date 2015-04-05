@@ -23,3 +23,5 @@
 * ...... [[5.3.1. Extending metadata|5.-Customization#531-extending-metadata]]
 * ...... [[5.3.2. Extending message resolver and builder|5.-Customization#532-extending-message-resolver-and-builder]]
 * ...... [[5.3.3. Extending validator factory|5.-Customization#533-extending-validator-factory]]
+* [[6. Constrained map]]
+* [[7. Future work]]
